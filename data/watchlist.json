@@ -1,0 +1,36 @@
+{
+  "watchlist": [
+    {
+      "symbol": "RELIANCE.NS",
+      "name": "Reliance Industries"
+    },
+    {
+      "symbol": "TCS.NS",
+      "name": "Tata Consultancy Services"
+    },
+    {
+      "symbol": "INFY.NS",
+      "name": "Infosys"
+    },
+    {
+      "symbol": "HDFCBANK.NS",
+      "name": "HDFC Bank"
+    },
+    {
+      "symbol": "NVDIA",
+      "name": "NVDA"
+    },
+    {
+      "symbol": "WIPRO.NS",
+      "name": "Wipro"
+    }
+  ],
+  "top_stocks": [
+    "RELIANCE.NS",
+    "TCS.NS",
+    "INFY.NS",
+    "HDFCBANK.NS",
+    "ICICIBANK.NS",
+    "SBIN.NS"
+  ]
+}

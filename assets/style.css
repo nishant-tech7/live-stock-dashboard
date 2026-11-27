@@ -1,0 +1,12 @@
+.card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+  margin-bottom: 12px;
+}
+.card-name { font-weight: 600; font-size: 1rem; }
+.card-symbol { color: #6b7280; font-size: 0.8rem; }
+.card-price { font-size: 1.5rem; font-weight: 700; margin: 6px 0; }
+.up { color: #15803d; }
+.down { color: #b91c1c; }
