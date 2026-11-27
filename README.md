@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Live Stock Dashboard
 
 A Streamlit dashboard for Indian markets (NIFTY 50, SENSEX) with live charts,
@@ -21,3 +22,7 @@ streamlit run app.py
 ## Notes
 - Market data comes from Yahoo Finance via `yfinance` (NSE tickers use `.NS`).
 - Data may be delayed by about 15 minutes.
+=======
+# live-stock-dashboard
+Live Stock Dashboard is a Streamlit app for NIFTY 50 and SENSEX. It features market overview, candlestick and volume charts, RSI, MACD, SMA and EMA indicators, news headlines, and a stock watchlist with performance comparison. Built with Python, Pandas, Plotly and yfinance.
+>>>>>>> f50c5170ed328dae6ab2b1c432591e9b3e7d7819
